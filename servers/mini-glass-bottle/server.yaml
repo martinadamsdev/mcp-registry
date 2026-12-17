@@ -1,0 +1,17 @@
+name: mini-glass-bottle
+type: remote
+meta:
+  category: ecommerce
+  tags:
+    - packaging
+    - cosmetic-packaging
+    - perfume-bottles
+    - ecommerce
+    - remote
+about:
+  title: Mini Glass Bottle MCP
+  description: Search perfume sample bottles, glass vials, mini spray bottles, dropper and serum bottles, jars and skincare packaging; check MOQ, compare products and prepare RFQ drafts.
+  icon: https://miniglassbottle.com/favicon-512x512.png
+remote:
+  transport_type: streamable-http
+  url: https://miniglassbottle.com/api/mcp
